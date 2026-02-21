@@ -1,0 +1,39 @@
+.Container {
+    display: grid;
+    grid-template-columns: auto 2fr 1fr;
+   
+  grid-template-rows: 100px 3fr 1.5fr;
+    
+    height: 100vh;
+    gap: 10px;
+    padding: 5px;
+
+    grid-template-areas:
+        "A    A    A"  
+        "B    B    B"      
+        "C    C    C";   
+}
+
+
+.A { grid-area: A;
+          background-color: gray; 
+        }
+
+.B     { grid-area: B;
+          background-color: gray; 
+        }
+
+.C     { grid-area: C;     
+          background-color: gray; 
+        }
+
+
+
+.item {
+    border: 2px solid #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+}

@@ -1,0 +1,49 @@
+.Container {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: auto 1fr 1fr auto; 
+    height: 100vh;
+    gap: 10px;
+    padding: 10px;
+
+    grid-template-areas:
+        "header  header  header"  
+        "l1      cuerpo  r1"      
+        "l2      cuerpo  r1"     
+        "pie     pie     pie";   
+}
+
+
+.header { grid-area: header;
+          background-color: gray; 
+        }
+
+.l1     { grid-area: l1;
+         background-color: gray; 
+        }
+
+.l2     { grid-area: l2;     
+         background-color: gray; 
+        }
+
+.cuerpo { grid-area: cuerpo;
+         background-color: gray; 
+        }
+
+.r1     { grid-area: r1;    
+         background-color: gray; 
+        }
+
+.pie    { grid-area: pie;   
+        background-color: gray; 
+        }
+
+
+.item {
+    border: 2px solid #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+}

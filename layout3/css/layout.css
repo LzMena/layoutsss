@@ -1,0 +1,42 @@
+.Container {
+    display: grid;
+    grid-template-columns: 200px 2fr 200px;
+  grid-template-rows: 100px 3fr 1.5fr;
+    height: 100vh;
+    gap: 10px;
+    padding: 5px;
+    grid-template-areas:
+        "A    A    A"  
+        "B1   B2   B3"      
+        "C    C    C";   
+}
+
+
+.A { grid-area: A;
+     background-color: gray; 
+        }
+
+.B1   { grid-area: B1;
+        background-color: gray; 
+        }
+.B2    { grid-area: B2;
+         background-color: gray; 
+        }
+.B3    { grid-area: B3;
+        background-color: gray; 
+        }
+
+.C     { grid-area: C;     
+        background-color: gray; 
+        }
+
+
+
+.item {
+    border: 2px solid #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+}
